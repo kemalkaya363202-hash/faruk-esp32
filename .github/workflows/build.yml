@@ -15,8 +15,8 @@ jobs:
           arduino-cli config init
           arduino-cli config set network.connection_timeout 600s
           arduino-cli config set library.enable_unsafe_install true
-          arduino-cli core update-index --additional-urls https://github.io
-          arduino-cli core install esp32:esp32 --additional-urls https://github.io
+          arduino-cli core update-index --additional-urls https://githubusercontent.com
+          arduino-cli core install esp32:esp32 --additional-urls https://githubusercontent.com
           arduino-cli lib install --zip-path *.zip
           arduino-cli compile --fqbn esp32:esp32:esp32s3 --output-dir ./build .
 
