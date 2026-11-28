@@ -11,7 +11,9 @@ jobs:
 
       - name: Install Arduino CLI & Compile
         run: |
-          curl -fsSL https://githubusercontent.com | BINDIR=/usr/local/bin sh
+          wget -q https://arduino.cc
+          tar -xzf arduino-cli_latest_Linux_64bit.tar.gz
+          sudo mv arduino-cli /usr/local/bin/
           arduino-cli config init
           arduino-cli config set network.connection_timeout 600s
           arduino-cli config set library.enable_unsafe_install true
